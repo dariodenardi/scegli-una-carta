@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#21194f">
+  <title>Scegli una carta!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="title">🃏 <span>Scegli una carta!</span> ✨</div>
+      <p>Ricorda: solo una volta potrai cliccare.</p>
+    </header>
+
+    <section class="cards" aria-label="Tre carte">
+      <button class="card" data-index="0" aria-label="Carta 1">
+        <span class="card-inner">
+          <span class="card-face card-back">✦<br><small>★</small><br>✦</span>
+          <span class="card-face card-front">🍽️<strong>CENA<br>FUORI</strong></span>
+        </span>
+      </button>
+      <button class="card" data-index="1" aria-label="Carta 2">
+        <span class="card-inner">
+          <span class="card-face card-back">✦<br><small>★</small><br>✦</span>
+          <span class="card-face card-front">🍽️<strong>CENA<br>FUORI</strong></span>
+        </span>
+      </button>
+      <button class="card" data-index="2" aria-label="Carta 3">
+        <span class="card-inner">
+          <span class="card-face card-back">✦<br><small>★</small><br>✦</span>
+          <span class="card-face card-front">🍽️<strong>CENA<br>FUORI</strong></span>
+        </span>
+      </button>
+    </section>
+
+    <p class="hint">Scegli con il cuore ❤️</p>
+  </main>
+
+  <div class="modal show" id="rulesModal" role="dialog" aria-modal="true" aria-labelledby="rulesTitle">
+    <div class="modal-box">
+      <div class="modal-icon">📖</div>
+      <h2 id="rulesTitle">Regole del gioco</h2>
+      <ul>
+        <li>Ci sono tre carte davanti a te.</li>
+        <li>Clicca su una delle carte.</li>
+        <li>Ricorda: solo una volta potrai cliccare!</li>
+        <li>Qualunque carta scegli, apparirà la stessa scritta.</li>
+      </ul>
+      <button class="primary" id="startBtn">OK, HO CAPITO!</button>
+    </div>
+  </div>
+
+  <div class="modal" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+    <div class="modal-box compact">
+      <div class="modal-icon">❓</div>
+      <h2 id="confirmTitle">Sei sicuro di girare questa carta?</h2>
+      <div class="actions">
+        <button class="secondary" id="noBtn">No</button>
+        <button class="primary" id="yesBtn">Sì, gira!</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
